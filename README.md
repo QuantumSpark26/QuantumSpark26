@@ -1,16 +1,38 @@
-## Hi there 👋
+# Greetings, I'm QuantumSpark26 🎯
 
-<!--
-**QuantumSpark26/QuantumSpark26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · native English, fluent Bulgarian
 
-Here are some ideas to get you started:
+> Hi! Diving into Rust · Python & Django · music & running
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 🌱 Learning Norwegian and Dutch
+- 📍 Based in Uppsala
+
+### Beyond code
+
+- Enjoys painting and skiing
+- Always up for a good book recommendation
+
+### Curious about
+
+- automation
+- Linux
+
+### Tech I use
+
+- `C++`
+- `C++ & Python`
+- `Lua`
+- `TypeScript & React`
+- `OCaml`
+- `TypeScript`
+
+### Right now
+
+- 🔨 Building a bot for personal use
+- 📚 Learning Python and Go
+
+---
+
+_Programs must be written for people to read. — Harold Abelson_
